@@ -27,6 +27,8 @@ There may be some incorrect information in the article. I hope i can correct err
 
 ## Machine Learning And deep learning Resources
 
+- [arXiv Preprints Research MCP](https://www.mcpstamp.com/free-servers/arxiv-preprints-research-mcp/) - Free MCP server for searching arXiv machine learning and deep learning papers without API keys.
+
 - [Chapter 1](https://github.com/ty4z2008/Qix/blob/master/dl.md)
 
 - [Chapter 2](https://github.com/ty4z2008/Qix/blob/master/dl2.md)
